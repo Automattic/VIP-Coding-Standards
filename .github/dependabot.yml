@@ -14,3 +14,14 @@ updates:
       prefix: "GH Actions:"
     labels:
       - "Type: Maintenance"
+
+  - package-ecosystem: "composer"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      time: "09:00"
+    versioning-strategy: "widen"
+    commit-message:
+      prefix: "Composer:"
+    labels:
+      - "Type: Maintenance"
