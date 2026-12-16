@@ -25,3 +25,9 @@ updates:
       prefix: "Composer:"
     labels:
       - "Type: Maintenance"
+    # Drop these when CI can be relied on to confirm compatibility.
+    ignore:
+      - dependency-name: "squizlabs/php_codesniffer"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "phpunit/phpunit"
+        update-types: ["version-update:semver-major"]
